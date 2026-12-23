@@ -1,0 +1,31 @@
+# OC Premier Garage Door Service
+
+> Independent local garage door repair request and quote matching across Orange County.
+
+In Orange County, broken garage door spring replacement typically costs about $175–$400, opener repair about $125–$350, and off-track door repair about $150–$400. Same-day visits are often available for broken springs and stuck doors.
+
+## Core Pages
+- [Home & Interactive Triage](https://ocpremiergaragedoor.com/)
+- [Emergency Triage & Safety Guide](https://ocpremiergaragedoor.com/emergency.html)
+- [Typical Regional Pricing](https://ocpremiergaragedoor.com/pricing.html)
+- [Frequently Asked Questions](https://ocpremiergaragedoor.com/faq.html)
+- [How Our Dispatch Network Works](https://ocpremiergaragedoor.com/about.html)
+- [Request Dispatch / Quote](https://ocpremiergaragedoor.com/contact.html)
+
+## Core Services
+- [Broken Spring Repair](https://ocpremiergaragedoor.com/services/broken-garage-door-spring-repair.html): Typical range $175–$400. Loud bang from the garage and a door that won't lift? A broken spring is the most common cause.
+- [Garage Door Opener Repair](https://ocpremiergaragedoor.com/services/garage-door-opener-repair.html): Typical range $125–$350 repair; $350–$800 replacement. Opener hums, reverses, or won't respond to the remote? Diagnose and fix the problem.
+- [Off-Track Door Repair](https://ocpremiergaragedoor.com/services/garage-door-off-track-repair.html): Typical range $150–$400. Door crooked, jammed, or hanging off its track? Get it realigned safely.
+- [Cable & Roller Repair](https://ocpremiergaragedoor.com/services/garage-door-cable-roller-repair.html): Typical range $125–$350. Frayed cables, snapped lift cables, or noisy worn rollers repaired or replaced.
+- [New Garage Door Installation](https://ocpremiergaragedoor.com/services/new-garage-door-installation.html): Typical range $1,200–$4,500+ installed. Replace an old, damaged, or dated garage door with a new insulated or designer door.
+- [Maintenance & Tune-Up](https://ocpremiergaragedoor.com/services/garage-door-maintenance-tune-up.html): Typical range $90–$200. Annual tune-up to keep springs, rollers, and openers working safely and quietly.
+
+## Service Areas (Orange County)
+- [Irvine](https://ocpremiergaragedoor.com/areas/irvine.html) (ZIPs 92602–92620): Woodbridge, Northwood, Turtle Rock, Portola Springs, Great Park, and surrounding Irvine villages.
+- [Anaheim & Orange](https://ocpremiergaragedoor.com/areas/anaheim-orange.html) (ZIPs 92801–92808, 92867–92869): Anaheim Hills, central and west Anaheim, and the City of Orange.
+- [Huntington Beach, Newport Beach & Costa Mesa](https://ocpremiergaragedoor.com/areas/huntington-newport-costa-mesa.html) (ZIPs 92646–92649, 92625, 92627, 92660): Coastal communities including Huntington Beach, Newport Beach, and Costa Mesa.
+- [Santa Ana & Tustin](https://ocpremiergaragedoor.com/areas/santa-ana-tustin.html) (ZIPs 92701–92707, 92780, 92782): Santa Ana neighborhoods, Tustin, and Tustin Ranch.
+- [Mission Viejo & Lake Forest](https://ocpremiergaragedoor.com/areas/mission-viejo-lake-forest.html) (ZIPs 92691, 92692, 92630, 92610): Mission Viejo, Lake Forest, Foothill Ranch, and surrounding south county neighborhoods.
+
+## Disclosure
+OC Premier Garage Door Service is an independent local dispatch and quote-matching network. All price ranges and arrival windows are typical regional estimates; final quotes are confirmed on-site before work begins.
